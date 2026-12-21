@@ -32,6 +32,6 @@
   ],
   "devDependencies": {
     "cheerio": "^1.0.0-rc.10",
-    "glob": "^8.0.1"
+    "glob": "^14.0.6"
   }
 }
